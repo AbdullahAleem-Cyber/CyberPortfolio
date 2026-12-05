@@ -1,0 +1,4 @@
+Day 87 Practical Check
+Target: 127.0.0.1 (local loopback only)
+Action: Inspected HTTP response headers via curl -I
+Note: Safe local verification; no real targets, tokens, or private IPs included.
