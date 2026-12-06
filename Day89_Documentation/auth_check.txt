@@ -1,0 +1,4 @@
+Day 89 Practical Check
+Target: http://127.0.0.1:8000/account (local loopback only)
+Action: Sent GET request with sample header X-Auth-Check: demo
+Note: Safe local check; no real targets, tokens, credentials, or private IPs included.
