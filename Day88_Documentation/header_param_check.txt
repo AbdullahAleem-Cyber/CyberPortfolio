@@ -1,0 +1,4 @@
+Day 88 Practical Check
+Target: http://127.0.0.1:8000/test?item=demo (local loopback only)
+Focus: Request headers, Host header, and query parameter structure
+Note: Safe local check; no real targets, cookies, tokens, or private IPs included.
