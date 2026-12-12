@@ -1,0 +1,4 @@
+Day 92 Practical Check
+Target: http://127.0.0.1:8000/session/status (local loopback only)
+Action: Sent local GET request with sample non-sensitive session cookie label
+Note: Safe local check; no real targets, real session cookies/tokens, credentials, or private IPs included.
