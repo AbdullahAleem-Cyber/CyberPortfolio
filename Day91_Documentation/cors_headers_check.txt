@@ -1,0 +1,4 @@
+Day 91 Practical Check
+Target: http://127.0.0.1:8000/api/data (local loopback only)
+Action: Sent local GET request with sample Origin header
+Note: Safe local check; no real targets, tokens, credentials, or private IPs included.
