@@ -1,0 +1,4 @@
+Day 90 Practical Check
+Target: http://127.0.0.1:8000/settings (local loopback only)
+Action: Sent local POST request with sample dummy cookie and form parameter
+Note: Safe local check; no real targets, real session cookies, tokens, or private IPs included.
