@@ -1,0 +1,4 @@
+Day 93 Practical Check
+Target: http://127.0.0.1:8000/search (local loopback only)
+Action: Sent local GET request with URL-encoded sample parameter
+Note: Safe local check; no real targets, tokens, credentials, or private IPs included.
